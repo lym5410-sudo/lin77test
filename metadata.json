@@ -1,0 +1,5 @@
+{
+  "name": "夢想職業變身器",
+  "description": "幫助幼兒園小朋友探索未來職業的想像，透過AI合成照片，並包含安全防護機制。",
+  "requestFramePermissions": ["camera"]
+}
